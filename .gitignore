@@ -21,3 +21,12 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+node_modules/
+.env
+dist/ # if you have a build folder
+.DS_Store # common on Mac
+node_modules/
+.env
+dist/
+.DS_Store
+__pycache__/
